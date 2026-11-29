@@ -90,3 +90,4 @@ Langfuse:
 
 <img width="3797" height="902" alt="image" src="https://github.com/user-attachments/assets/3e5a4d82-15ff-4e8f-9544-61008c287125" />
 
+<img width="2870" height="855" alt="image" src="https://github.com/user-attachments/assets/fa72dbef-b987-4dce-a2a0-b225d6b966d4" />
