@@ -88,6 +88,10 @@ Langfuse:
 
 <img width="3785" height="2010" alt="image" src="https://github.com/user-attachments/assets/e0d049e0-d9bf-46f4-b0db-78c1d19e4069" />
 
+
+Inference Take time:
+====================
+
 <img width="3797" height="902" alt="image" src="https://github.com/user-attachments/assets/3e5a4d82-15ff-4e8f-9544-61008c287125" />
 
 <img width="2870" height="855" alt="image" src="https://github.com/user-attachments/assets/fa72dbef-b987-4dce-a2a0-b225d6b966d4" />
@@ -95,6 +99,9 @@ Langfuse:
 
 different Search:
 ==================
+
+
+first time query - retriever takes time.
 
 <img width="2175" height="1377" alt="image" src="https://github.com/user-attachments/assets/ef669453-4133-41a8-8ee2-3a9515fba18e" />
 
