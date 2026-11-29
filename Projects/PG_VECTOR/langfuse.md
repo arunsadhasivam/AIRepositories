@@ -106,3 +106,19 @@ first time query - retriever takes time.
 <img width="2175" height="1377" alt="image" src="https://github.com/user-attachments/assets/ef669453-4133-41a8-8ee2-3a9515fba18e" />
 
 <img width="3370" height="1002" alt="image" src="https://github.com/user-attachments/assets/5be17dd7-58c2-48ad-96f1-183287d9a4c0" />
+
+
+okta big 9 page document:
+==========================
+
+
+
+<img width="3735" height="1150" alt="image" src="https://github.com/user-attachments/assets/a385e122-e5fb-4de2-b2dd-07a100326416" />
+
+<img width="2585" height="1760" alt="image" src="https://github.com/user-attachments/assets/e9a09d1f-066f-4077-9e73-9349285e887b" />
+
+Again Retrieval Takes Time !!!
+
+<img width="3380" height="1172" alt="image" src="https://github.com/user-attachments/assets/f39f14e0-f635-49e1-a00b-5b5a692442b7" />
+
+
