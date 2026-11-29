@@ -88,3 +88,4 @@ Langfuse:
 
 <img width="3785" height="2010" alt="image" src="https://github.com/user-attachments/assets/e0d049e0-d9bf-46f4-b0db-78c1d19e4069" />
 
+<img width="3797" height="902" alt="image" src="https://github.com/user-attachments/assets/3e5a4d82-15ff-4e8f-9544-61008c287125" />
