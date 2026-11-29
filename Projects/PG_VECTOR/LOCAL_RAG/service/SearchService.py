@@ -40,7 +40,7 @@ class SearchService:
             result = requests.post(endPointQUery,
                                    headers={"Content-Type": "application/json"},
                                    json={'query':query,'search_type':search_type,'user_role':user_role,'pwd':pwd},
-                                   timeout=(3, 30) )  #added to fix timeout issue with vector db search
+                                   timeout=(3, 50) )  #added to fix timeout issue with vector db search
             try:
                 response = result.json().get('message')
             except Exception as e:
@@ -49,8 +49,12 @@ class SearchService:
             end_time = time.perf_counter()
             time_taken = end_time - start_time
             logging.info(f":::::::::::::::::::: DB LAYER CALL > VECTOR DB SEARCH END > INFERENCE TIME TAKEN: {time_taken}::::::::::::::::::::")
-            LANGFUSE_TRACER.trace_event(name="INFERENCE_TIME", input={"query": query, "search_type": search_type}, output={ "inference_time": time_taken,"RESPONSE_TOKENS_SIZE": len(str(response))}) 
-
+            #LANGFUSE_TRACER.trace_event(name="INFERENCE_TIME", input={"query": query, "search_type": search_type}, output={ "inference_time": time_taken,"RESPONSE_TOKENS_SIZE": len(str(response))}) 
+            LANGFUSE_TRACER.trace_generation(name="INFERENCE_TIME_METRICS", input={"query": query, "search_type": search_type, "user_role": user_role}, 
+                                                                output={"RESPONSE_TOKENS_SIZE": len(str(response))}, 
+                                                                input_tokens=len(str(query)),  
+                                                                output_tokens=len(str(response)),
+                                                                metadata={"time_taken": time_taken, "role": user_role})  
             if response:
                 logging.info(f"::::: SERVICE LAYER >:searchQuery::: FINAL response length={len(str(response))}")  # log the size instead of the whole response
                 self.cache.set(querykey, None, response)  # or store embedding+result later

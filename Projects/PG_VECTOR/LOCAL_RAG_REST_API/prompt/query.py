@@ -110,7 +110,14 @@ def query(query,search_type,user_role,pwd):
             )
             response =  configureAndProcessRetriever(query, search_type,  vectorRetriever)
             logging.info("-----------------------VECTOR DB LAYER > :QUERY END--------------------------------------")
-            LANGFUSE_TRACER.trace(name="query-complete", model=LLM_MODEL, input={"query": query, "search_type": search_type}, output={"response": str(response)}) 
+            #LANGFUSE_TRACER.trace(name="query-complete", model=LLM_MODEL, input={"query": query, "search_type": search_type}, output={"response": str(response)}) 
+            LANGFUSE_TRACER.trace_generation(name="QUERY_METRICS", input={"query": query, "search_type": search_type, "user_role": user_role}, 
+                                                                output={"RESPONSE_TOKENS_SIZE": len(str(response))}, 
+                                                                input_tokens=len(str(query)),  
+                                                                output_tokens=len(str(response)),
+                                                                model=TEXT_EMBEDDING_MODEL,
+                                                                metadata={"model": TEXT_EMBEDDING_MODEL, "role": user_role})    
+
 
             return response
     except Exception as e:
@@ -173,7 +180,7 @@ def configureAndProcessRetriever(query,search_type,vectorRetriever):
     # response =  getJudgeResponse(retriever,hybridRetriever,query,response,llm,retrieved_docs)
     response = getRetreiverResponseWithoutJudge(retriever,query)
     logging.info(f':::::: RETRIEVER LAYER > : RESPONSE AFTER VECTOR SEARCH :::::{len(response)}')
-    LANGFUSE_TRACER.trace(name="retriever-response", model=LLM_MODEL, input={"query": query, "search_type": search_type}, output={"response": str(response)})
+    LANGFUSE_TRACER.trace(name="RETRIEVER_RESPONSE_METRICS", model=LLM_MODEL, input={"query": query, "search_type": search_type}, output={"response": str(response)})
 
     return response
 
