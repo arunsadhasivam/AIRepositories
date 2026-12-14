@@ -41,13 +41,15 @@ Step 3: create mount drive on windows:
 
 go to windows path in ubuntu (vllm-demo) arun@Home:/mnt/c/WorkSpace/VLLMInference$
 
-without vllm
+without VLLM
 =============
 
-<img width="3837" height="1060" alt="image" src="https://github.com/user-attachments/assets/c8fd3c61-400f-4e71-a0f8-6a9ecfd5a9bc" />
+<img width="3757" height="725" alt="image" src="https://github.com/user-attachments/assets/b9a16bae-5a53-4509-93d4-3ba4163ac928" />
+
 
 with VLLM
-=============
+=========
 
+below error "Not enough SMs to use max_autotune_gemm mode"
+<img width="3667" height="1735" alt="image" src="https://github.com/user-attachments/assets/f68ba3c1-0f8b-4d2c-bcd8-010852a5c6c9" />
 
-<img width="3725" height="1307" alt="image" src="https://github.com/user-attachments/assets/64987b3f-db32-4bec-8ed3-757da0311d5e" />
