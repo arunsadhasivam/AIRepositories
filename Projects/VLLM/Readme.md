@@ -1,8 +1,9 @@
 Requirements:
 ==============
 
-- vllm only support ubuntu not native windows.
-- try to set up ubuntu on wsl.
+- vllm only run on ubuntu
+- in window need wsl and ubuntu.
+- so install ubuntu and wsl
 
   
 Step 1:
